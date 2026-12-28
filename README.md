@@ -2,6 +2,8 @@
 
 LEI012 Applied Project - 2026/27 · PostgreSQL 18
 
+Students: 260001312, 260001318 and 260001321
+
 ## Project components
 
 - `01_model/`: requirements, business rules and ER diagram (Part A).
