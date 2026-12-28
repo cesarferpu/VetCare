@@ -1,0 +1,13 @@
+.env
+*.env
+!.env.example
+*.dump
+*.backup
+*.sql.gz
+__pycache__/
+*.py[cod]
+.dbeaver/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
